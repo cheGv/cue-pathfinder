@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cue Pathfinder</title>
+<meta name="claude:search" content="Cue Pathfinder, a parent app in wisteria pastels inspired by Korean patchwork cloth. A parent teaches it her child's own signs in a short intake, then answers five questions a day; each answer sews a piece of cloth, and the month shows every day. Works on a phone, keeps its data in the browser, and has a sample child to look around.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2FC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pathfinder">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage" aria-hidden="true"><div id="quilt"></div><div id="say"></div></div>
+  <div id="side"><main id="view" tabindex="-1"></main></div>
+  <nav aria-label="Pages"></nav>
+</div>
+<div id="doc" role="alertdialog" aria-modal="true" aria-labelledby="dt" aria-describedby="dd"><h1 id="dt"></h1><p id="dd"></p><div class="row"><button class="go" id="read">I've read this</button><a class="go" href="tel:112">Call 112</a></div></div>
+<script src="words.js"></script>
+<script src="cloth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
